@@ -389,15 +389,16 @@ using (var apiClient = new DaylightDurationCalculatorAPIClient("[YOUR_API_KEY]")
       "latitude": 40.7128,
       "longitude": -74.006
     },
+    "timezone": "America/New_York",
     "condition": "Normal",
     "description": "Standard sunrise and sunset",
-    "sunrise": "09:25:09",
-    "sunset": "24:30:44",
+    "sunrise": "05:25:09",
+    "sunset": "20:30:44",
     "daylight_duration": {
       "total_minutes": 905.58,
       "hours": 15,
       "minutes": 5,
-      "formatted": "15:05:00"
+      "formatted": "15:05:34"
     },
     "day_of_year": 173,
     "is_valid": true

@@ -38,6 +38,9 @@ namespace APIVerve.API.DaylightDurationCalculator
         [JsonProperty("location")]
         public Location Location { get; set; }
 
+        [JsonProperty("timezone")]
+        public string Timezone { get; set; }
+
         [JsonProperty("condition")]
         public string Condition { get; set; }
 
@@ -48,7 +51,7 @@ namespace APIVerve.API.DaylightDurationCalculator
         public DateTimeOffset? Sunrise { get; set; }
 
         [JsonProperty("sunset")]
-        public string Sunset { get; set; }
+        public DateTimeOffset? Sunset { get; set; }
 
         [JsonProperty("daylight_duration")]
         public DaylightDuration DaylightDuration { get; set; }
