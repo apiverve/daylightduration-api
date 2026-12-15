@@ -27,6 +27,7 @@ declare module '@apiverve/daylightduration' {
   interface DaylightDurationCalculatorData {
       date:             Date | null;
       location:         Location;
+      timezone:         null | string;
       condition:        null | string;
       description:      null | string;
       sunrise:          null | string;
