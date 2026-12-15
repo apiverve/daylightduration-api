@@ -58,6 +58,7 @@ class PremiumInfo {
 class DaylightdurationData {
   String? date;
   DaylightdurationDataLocation? location;
+  String? timezone;
   String? condition;
   String? description;
   String? sunrise;
@@ -69,6 +70,7 @@ class DaylightdurationData {
   DaylightdurationData({
     this.date,
     this.location,
+    this.timezone,
     this.condition,
     this.description,
     this.sunrise,
@@ -81,6 +83,7 @@ class DaylightdurationData {
   factory DaylightdurationData.fromJson(Map<String, dynamic> json) => DaylightdurationData(
       date: json['date'],
       location: json['location'] != null ? DaylightdurationDataLocation.fromJson(json['location']) : null,
+      timezone: json['timezone'],
       condition: json['condition'],
       description: json['description'],
       sunrise: json['sunrise'],
